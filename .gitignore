@@ -1,0 +1,91 @@
+# =========================
+# Dependencias
+# =========================
+node_modules/
+
+# =========================
+# Compilación
+# =========================
+dist/
+build/
+.cache/
+.temp/
+tmp/
+
+# =========================
+# Variables de entorno
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# Editores
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Videos pesados
+# =========================
+public/videos/
+assets/videos/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# =========================
+# Material original / sin optimizar
+# =========================
+public/raw/
+assets/raw/
+originales/
+recursos-originales/
+
+# Archivos de diseño
+*.psd
+*.ai
+*.sketch
+*.fig
+*.xcf
+
+# =========================
+# Imágenes originales pesadas
+# No ignores JPG/PNG/WebP globalmente,
+# porque la página probablemente las necesita.
+# =========================
+*.tiff
+*.tif
+*.raw
+*.cr2
+*.nef
+*.arw
+
+# =========================
+# Archivos comprimidos
+# =========================
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
